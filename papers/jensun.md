@@ -1,3 +1,5 @@
+> **Official results (December 5, 2026).** The tables and verdict below are from earlier community-pod runs, when the baselines had not finished. The official reproduction is the Modal A100 run in [README.md](../README.md) and `results/`: **partially verified**. JensUn's own row still holds, but GradDiff and NPO kept much more retain utility than the paper reports, so the comparative claim is not supported on that run.
+
 # Unlearning That Lasts
 
 *Utility-Preserving, Robust, and Almost Irreversible Forgetting in LLMs (JensUn)*

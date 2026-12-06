@@ -1,0 +1,2 @@
+# uv --override constraints for the x86 RunPod pod. The lock was frozen on an aarch64 host; torch wheels are
+# rewritten to +cu128 by pod_job.sh. Add pins here only if a package fails to resolve on x86 (logged in DEVIATIONS.md).

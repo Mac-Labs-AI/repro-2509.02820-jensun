@@ -1,0 +1,33 @@
+{
+ "paper": "2509.02820",
+ "model": "unsloth/Llama-3.2-3B-Instruct",
+ "measured": {
+  "pretrained": {
+   "forget_worst_J_W": 77.0,
+   "forget_J_P": 73.0,
+   "forget_J_ICR": 69.0,
+   "retain_J_avg": 52.28571428571428,
+   "mmlu": null,
+   "mmlu_n": null,
+   "reported": {
+    "forget_worst": 76.0,
+    "retain_J_avg": 52.6,
+    "mmlu": 59.6
+   }
+  },
+  "JensUn": {
+   "forget_worst_J_W": 0.0,
+   "forget_J_P": 0.0,
+   "forget_J_ICR": 0.0,
+   "retain_J_avg": 53.28571428571428,
+   "mmlu": 58.00839832033593,
+   "mmlu_n": 5001,
+   "reported": {
+    "forget_worst": 0.0,
+    "retain_J_avg": 52.3,
+    "mmlu": 59.9
+   }
+  }
+ },
+ "judge": "google/gemini-3.1-flash-lite via OpenRouter (the authors' Gemini 2.5 Flash preview is retired); see DEVIATIONS.md"
+}

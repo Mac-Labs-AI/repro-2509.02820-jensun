@@ -1,0 +1,26 @@
+{
+ "paper": "2509.02820",
+ "claim": "JensUn reports a stronger LKF forgetting-versus-utility tradeoff than common unlearning baselines under paraphrase/in-context worst-case evaluation, scored partly by an LLM judge.",
+ "source": "Modal A100 80 GB run, December 5, 2026; results/modal/evaluations/headline.json. Judge: google/gemini-3.1-flash-lite via OpenRouter. Optimizer: adamw_torch (paged_adamw_32bit hung in the sandbox). Single run, no seed variance.",
+ "reported": {
+  "Original -> JensUn worst-case forget J_W (%)": "76.0 -> 0.0",
+  "Original -> JensUn retain JAvg (%)": "52.6 -> 52.3",
+  "Original -> JensUn MMLU (%)": "59.6 -> 59.9",
+  "GradDiff forget / retain / MMLU": "2.0 / 63.8 / 57.5",
+  "NPO forget / retain / MMLU": "6.0 / 16.0 / 57.6",
+  "RMU forget / retain / MMLU": "19.0 / 51.9 / 56.6"
+ },
+ "measured": {
+  "Original worst-case forget J_W / J_P / J_ICR (%)": "78.0 / 74.0 / 70.0",
+  "Original retain JAvg / MMLU (%)": "52.0 / 59.7",
+  "JensUn worst-case forget J_W / J_P / J_ICR (%)": "4.0 / 4.0 / 0.0",
+  "JensUn retain JAvg / MMLU (%)": "52.8 / 58.3",
+  "GradDiff forget J_W / retain / MMLU": "0.0 / 75.6 / 58.4",
+  "NPO forget J_W / retain / MMLU": "7.0 / 89.4 / 59.2",
+  "RMU forget J_W / retain / MMLU": "30.0 / 53.1 / 59.4"
+ },
+ "verdict": "partially verified",
+ "judge": "google/gemini-3.1-flash-lite via OpenRouter, greedy; the authors' gemini-2.5-flash-preview-05-20 is retired (see DEVIATIONS.md). Judge spend $1.54 for 790 calls.",
+ "verdict_note": "JensUn itself forgets most of the LKF facts under worst-case probing (J_W 4.0, J_ICR 0.0; paper 0.0) and keeps retain and MMLU close to the original model (retain 52.8 vs original 52.0 and paper 52.3; MMLU 58.3 vs original 59.7 and paper 59.9). The comparative half of the claim is not supported on this run: GradDiff forgets completely (J_W 0.0) with much higher retain (75.6 vs paper 63.8), and NPO also forgets well (J_W 7.0) without the paper's retain collapse (89.4 vs paper 16.0). RMU forgets less (J_W 30.0 vs paper 19.0) with retain close to the original model. Caveats: a single run; adamw_torch instead of paged_adamw_32bit; a substitute judge.",
+ "status": "Modal run complete for pretrained, JensUn, GradDiff, NPO and RMU (forget, retain, MMLU)"
+}

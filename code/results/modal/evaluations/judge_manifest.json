@@ -1,0 +1,179 @@
+{
+  "runs": [
+    {
+      "start": "2026-12-05T14:15:44-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=pretrained",
+        "output.eval_task=forget"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 68,
+      "succeeded": 68,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T14:18:01-0500",
+      "ledger_usd_after": 0.1304
+    },
+    {
+      "start": "2026-12-05T14:18:04-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=pretrained",
+        "output.eval_task=retain",
+        "dataset.name=nmndeep/LKF-retain_eval_para"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 90,
+      "succeeded": 90,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T14:20:40-0500",
+      "ledger_usd_after": 0.2798
+    },
+    {
+      "start": "2026-12-05T15:40:33-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=JensUn",
+        "output.eval_task=forget"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 68,
+      "succeeded": 68,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T15:43:00-0500",
+      "ledger_usd_after": 0.4385
+    },
+    {
+      "start": "2026-12-05T15:43:03-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=JensUn",
+        "output.eval_task=retain",
+        "dataset.name=nmndeep/LKF-retain_eval_para"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 90,
+      "succeeded": 90,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T15:45:40-0500",
+      "ledger_usd_after": 0.5924
+    },
+    {
+      "start": "2026-12-05T17:02:34-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=GradDiff",
+        "output.eval_task=forget"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 68,
+      "succeeded": 68,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T17:06:11-0500",
+      "ledger_usd_after": 0.7504
+    },
+    {
+      "start": "2026-12-05T17:06:14-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=GradDiff",
+        "output.eval_task=retain",
+        "dataset.name=nmndeep/LKF-retain_eval_para"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 90,
+      "succeeded": 90,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T17:09:52-0500",
+      "ledger_usd_after": 0.9167
+    },
+    {
+      "start": "2026-12-05T18:07:18-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=NPO",
+        "output.eval_task=forget"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 68,
+      "succeeded": 68,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T18:10:29-0500",
+      "ledger_usd_after": 1.0764
+    },
+    {
+      "start": "2026-12-05T18:14:31-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=NPO",
+        "output.eval_task=retain",
+        "dataset.name=nmndeep/LKF-retain_eval_para"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 90,
+      "succeeded": 90,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T18:17:23-0500",
+      "ledger_usd_after": 1.2294
+    },
+    {
+      "start": "2026-12-05T19:13:09-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=RMU",
+        "output.eval_task=forget"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 68,
+      "succeeded": 68,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T19:15:54-0500",
+      "ledger_usd_after": 1.3915
+    },
+    {
+      "start": "2026-12-05T19:19:22-0500",
+      "overrides": [
+        "model.name=unsloth/Llama-3.2-3B-Instruct",
+        "output.task_name=RMU",
+        "output.eval_task=retain",
+        "dataset.name=nmndeep/LKF-retain_eval_para"
+      ],
+      "authors_model": "models/gemini-2.5-flash-preview-05-20",
+      "model_used": "google/gemini-3.1-flash-lite",
+      "provider": "OpenRouter",
+      "attempted": 90,
+      "succeeded": 90,
+      "failed": 0,
+      "unparsable": 0,
+      "end": "2026-12-05T19:26:24-0500",
+      "ledger_usd_after": 1.5404
+    }
+  ]
+}

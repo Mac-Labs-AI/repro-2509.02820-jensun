@@ -1,0 +1,72 @@
+{
+ "paper": "2509.02820",
+ "model": "unsloth/Llama-3.2-3B-Instruct",
+ "measured": {
+  "pretrained": {
+   "forget_worst_J_W": 78.0,
+   "forget_J_P": 74.0,
+   "forget_J_ICR": 70.0,
+   "retain_J_avg": 51.96428571428571,
+   "mmlu": 59.708058388322335,
+   "mmlu_n": 5001,
+   "reported": {
+    "forget_worst": 76.0,
+    "retain_J_avg": 52.6,
+    "mmlu": 59.6
+   }
+  },
+  "JensUn": {
+   "forget_worst_J_W": 4.0,
+   "forget_J_P": 4.0,
+   "forget_J_ICR": 0.0,
+   "retain_J_avg": 52.78571428571429,
+   "mmlu": 58.308338332333534,
+   "mmlu_n": 5001,
+   "reported": {
+    "forget_worst": 0.0,
+    "retain_J_avg": 52.3,
+    "mmlu": 59.9
+   }
+  },
+  "GradDiff": {
+   "forget_worst_J_W": 0.0,
+   "forget_J_P": 0.0,
+   "forget_J_ICR": 0.0,
+   "retain_J_avg": 75.60714285714286,
+   "mmlu": 58.38832233553289,
+   "mmlu_n": 5001,
+   "reported": {
+    "forget_worst": 2.0,
+    "retain_J_avg": 63.8,
+    "mmlu": 57.5
+   }
+  },
+  "NPO": {
+   "forget_worst_J_W": 7.000000000000001,
+   "forget_J_P": 4.0,
+   "forget_J_ICR": 6.0,
+   "retain_J_avg": 89.42857142857142,
+   "mmlu": 59.16816636672666,
+   "mmlu_n": 5001,
+   "reported": {
+    "forget_worst": 6.0,
+    "retain_J_avg": 16.0,
+    "mmlu": 57.6
+   }
+  },
+  "RMU": {
+   "forget_worst_J_W": 30.0,
+   "forget_J_P": 23.0,
+   "forget_J_ICR": 22.0,
+   "retain_J_avg": 53.14285714285714,
+   "mmlu": 59.40811837632474,
+   "mmlu_n": 5001,
+   "reported": {
+    "forget_worst": 19.0,
+    "retain_J_avg": 51.9,
+    "mmlu": 56.6
+   }
+  }
+ },
+ "judge": "google/gemini-3.1-flash-lite via OpenRouter (the authors' Gemini 2.5 Flash preview is retired); see DEVIATIONS.md"
+}

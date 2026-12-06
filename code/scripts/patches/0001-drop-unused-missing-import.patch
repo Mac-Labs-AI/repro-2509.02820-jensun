@@ -1,0 +1,11 @@
+--- a/src/trainer/unlearn/jensun.py	2026-12-01 08:54:27.810182462 -0500
++++ b/src/trainer/unlearn/jensun.py	2026-12-01 09:33:02.144589811 -0500
+@@ -4,7 +4,7 @@
+ from typing import Any, Dict, List, Optional, Tuple, Union
+ 
+ from trainer.unlearn.base import UnlearnTrainer
+-from trainer.utils import TOK_EQ, compute_kl_divergence, jensun_retain_loss, jensun_multitok_loss, js_multitok_loss_with_eos, new_jensun_multitok_loss
++from trainer.utils import TOK_EQ, compute_kl_divergence, jensun_retain_loss, jensun_multitok_loss, js_multitok_loss_with_eos
+ 
+ 
+ class GradJSDiff(UnlearnTrainer):
