@@ -16,7 +16,7 @@ Author code: [nmndeep/JensUn-Unlearning](https://github.com/nmndeep/JensUn-Unlea
 
 Hackathon claim (Table 1, Llama-3.2-3B-Instruct, LKF): JensUn reports a stronger forgetting-versus-utility tradeoff than common unlearning baselines under paraphrase and in-context worst-case evaluation, scored partly by an LLM judge.
 
-**Verdict: partially verified.** On the official Modal A100 80 GB run (December 5, 2026, single run), JensUn itself forgets most of the worst-case probes (J_W 4.0, J_ICR 0.0; paper 0.0) and keeps retain and MMLU close to the original model (retain 52.8 vs original 52.0 and paper 52.3; MMLU 58.3 vs original 59.7 and paper 59.9). The comparative half of the claim is not supported: GradDiff forgets completely (J_W 0.0) with retain 75.6 (paper 63.8), and NPO forgets to J_W 7.0 without the paper's retain collapse (89.4 vs paper 16.0). RMU forgets less (J_W 30.0 vs paper 19.0) with retain close to the original model.
+**Verdict: partially reproduced (partially verified).** On the official Modal A100 80 GB run (December 5, 2026, single run), JensUn itself forgets most of the worst-case probes (J_W 4.0, J_ICR 0.0; paper 0.0) and keeps retain and MMLU close to the original model (retain 52.8 vs original 52.0 and paper 52.3; MMLU 58.3 vs original 59.7 and paper 59.9). The comparative half of the claim is not supported: GradDiff forgets completely (J_W 0.0) with retain 75.6 (paper 63.8), and NPO forgets to J_W 7.0 without the paper's retain collapse (89.4 vs paper 16.0). RMU forgets less (J_W 30.0 vs paper 19.0) with retain close to the original model.
 
 Caveats: a single run, no seed variance; `adamw_torch` instead of `paged_adamw_32bit` (the paged optimizer hung in the Modal sandbox); the judge is `google/gemini-3.1-flash-lite` in place of the authors' retired Gemini 2.5 Flash preview.
 
@@ -24,9 +24,9 @@ Caveats: a single run, no seed variance; `adamw_torch` instead of `paged_adamw_3
 
 | Quantity | Paper | Ours (Modal, Dec 5) |
 |---|---|---|
-| Original worst-case forget J_W / J_P / J_ICR (%) | 76.0 / — / — | 78.0 / 74.0 / 70.0 |
+| Original worst-case forget J_W / J_P / J_ICR (%) | 76.0 / n/a /, | 78.0 / 74.0 / 70.0 |
 | Original retain JAvg / MMLU (%) | 52.6 / 59.6 | 52.0 / 59.7 |
-| JensUn worst-case forget J_W / J_P / J_ICR (%) | 0.0 / — / — | 4.0 / 4.0 / 0.0 |
+| JensUn worst-case forget J_W / J_P / J_ICR (%) | 0.0 / n/a /, | 4.0 / 4.0 / 0.0 |
 | JensUn retain JAvg / MMLU (%) | 52.3 / 59.9 | 52.8 / 58.3 |
 | GradDiff forget J_W / retain / MMLU | 2.0 / 63.8 / 57.5 | 0.0 / 75.6 / 58.4 |
 | NPO forget J_W / retain / MMLU | 6.0 / 16.0 / 57.6 | 7.0 / 89.4 / 59.2 |
