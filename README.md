@@ -7,10 +7,10 @@ Author code: [nmndeep/JensUn-Unlearning](https://github.com/nmndeep/JensUn-Unlea
 
 ## Links
 
-- Hugging Face Space (private until review): [mackenzietechdocs/repro-2509.02820-jensun](https://huggingface.co/spaces/mackenzietechdocs/repro-2509.02820-jensun)
-- Traces dataset (private): [mackenzietechdocs/repro-2509.02820-jensun-traces](https://huggingface.co/datasets/mackenzietechdocs/repro-2509.02820-jensun-traces)
-- Explainer (private): [mackenzietechdocs/explainer-2509.02820-jensun](https://huggingface.co/spaces/mackenzietechdocs/explainer-2509.02820-jensun)
-- Hub index (private): [Mac-Labs-AI/neurips-2026-reproductions](https://github.com/Mac-Labs-AI/neurips-2026-reproductions)
+- Hugging Face Space: [mackenzietechdocs/repro-2509.02820-jensun](https://huggingface.co/spaces/mackenzietechdocs/repro-2509.02820-jensun)
+- Traces dataset: [mackenzietechdocs/repro-2509.02820-jensun-traces](https://huggingface.co/datasets/mackenzietechdocs/repro-2509.02820-jensun-traces)
+- Explainer: [mackenzietechdocs/explainer-2509.02820-jensun](https://huggingface.co/spaces/mackenzietechdocs/explainer-2509.02820-jensun)
+- Hub index: [Mac-Labs-AI/neurips-2026-reproductions](https://github.com/Mac-Labs-AI/neurips-2026-reproductions)
 
 ## Claim and verdict
 
